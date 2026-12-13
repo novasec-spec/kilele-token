@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b1446"/>
+      <stop offset="1" stop-color="#0a3d4a"/>
+    </linearGradient>
+    <linearGradient id="peak" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd36b"/>
+      <stop offset="1" stop-color="#ff7a3d"/>
+    </linearGradient>
+    <linearGradient id="peak2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3fe0c5"/>
+      <stop offset="1" stop-color="#1a8f9e"/>
+    </linearGradient>
+  </defs>
+  <circle cx="256" cy="256" r="248" fill="url(#bg)"/>
+  <circle cx="256" cy="256" r="232" fill="none" stroke="#ffd36b" stroke-opacity=".35" stroke-width="6"/>
+  <circle cx="352" cy="168" r="34" fill="#ffd36b" opacity=".9"/>
+  <path d="M86 380 L196 228 L248 290 L316 176 L426 380 Z" fill="url(#peak2)"/>
+  <path d="M148 380 L276 150 L404 380 Z" fill="url(#peak)"/>
+  <path d="M276 150 L306 204 L288 196 L276 214 L262 196 L246 204 Z" fill="#ffffff"/>
+  <rect x="86" y="376" width="340" height="10" rx="5" fill="#ffd36b" opacity=".6"/>
+  <text x="256" y="446" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="46" font-weight="800" fill="#ffffff" letter-spacing="6">KILE</text>
+</svg>
