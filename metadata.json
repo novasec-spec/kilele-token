@@ -1,9 +1,9 @@
 {
   "name": "Kilele",
   "symbol": "KILE",
-  "description": "Kilele (Swahili for 'summit') — a community token on Solana. Fixed supply of 100,000,000 KILE.",
+  "description": "Kilele (Swahili for 'summit') â€” a community token on Solana. Fixed supply of 100,000,000 KILE.",
   "image": "https://raw.githubusercontent.com/novasec-spec/kilele-token/main/logo.png",
-  "external_url": "",
+  "external_url": "https://novasec-spec.github.io/kilele-token/",
   "attributes": [
     { "trait_type": "Total Supply", "value": "100000000" },
     { "trait_type": "Decimals", "value": "9" }
