@@ -81,7 +81,7 @@
       </div>
       <div class="ca">
         <small>Token address</small>
-        <code id="ca">Launching soon. Address will appear here.</code>
+        <code id="ca">AvaP5DWaVbzR2ivd43XpGZhGNgpKmfqSBaAXTTBhBe5E</code>
         <button id="copy" type="button">Copy</button>
       </div>
     </div>
@@ -111,13 +111,14 @@
       <h3>Distribution</h3>
       <p id="distribution">All 100,000,000 KILE are minted to the creator wallet
         <code style="color:var(--text)">7gaVBTfuodCgoASwnu1xpQGUjUEBE9CkrCzHsq7BBZoo</code>.
-        How much goes into the public trading pool will be published here at launch.</p>
+        Launched on Solana mainnet on 13 December 2026, with minting and freezing switched off in the same step.
+        How much goes into the public trading pool will be published here when the pool opens.</p>
     </div>
   </section>
 
   <section id="buy">
     <h2>How to get KILE</h2>
-    <p class="sub">KILE becomes tradeable once its trading pool (KILE/SOL) is live. Until then, this guide is a preview.</p>
+    <p class="sub">KILE is live on Solana. It becomes tradeable once its trading pool (KILE/SOL) opens; until then, this guide is a preview.</p>
     <ol class="steps">
       <li><b>Get a Solana wallet</b><span>Install Phantom or Solflare. Write your seed phrase on paper and never share it with anyone.</span></li>
       <li><b>Add SOL</b><span>Buy SOL on an exchange or in the wallet app and keep a little extra for network fees.</span></li>
@@ -146,7 +147,7 @@
 
 <script>
   // Set MINT to the mainnet token address after launch.
-  const MINT = "";
+  const MINT = "AvaP5DWaVbzR2ivd43XpGZhGNgpKmfqSBaAXTTBhBe5E";
   if (MINT) {
     document.getElementById("ca").textContent = MINT;
     document.getElementById("explorerLink").href = "https://explorer.solana.com/address/" + MINT;
